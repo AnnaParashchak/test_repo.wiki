@@ -4,7 +4,7 @@
 
 **Table of Contents**
 
-1. [Sample 1](Sample-1)
+1. [**Sample 1**](***Sample-1**)
 2. [**Sample 2**](***Sample-2**)
 3. [**Sample 3**](***Sample-3**)
 4. [**Sample 4**](***Sample-4**)
